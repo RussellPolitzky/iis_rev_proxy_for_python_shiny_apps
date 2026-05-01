@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.vscode/
+.kiro/
+*.pyc
+logs/
+node_modules/

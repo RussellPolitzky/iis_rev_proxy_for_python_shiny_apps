@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>502 - Backend Service Unavailable</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 1rem;
+        }
+        .container {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+            padding: 2.5rem;
+            max-width: 560px;
+            width: 100%;
+            text-align: center;
+        }
+        h1 {
+            color: #dc3545;
+            font-size: 1.75rem;
+            margin-bottom: 0.5rem;
+        }
+        .status-code {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #dc3545;
+            margin-bottom: 0.25rem;
+        }
+        p {
+            line-height: 1.6;
+            margin: 0.75rem 0;
+        }
+        .instructions {
+            background: #f1f3f5;
+            border-left: 4px solid #0d6efd;
+            padding: 1rem 1.25rem;
+            margin: 1.5rem 0;
+            text-align: left;
+            border-radius: 0 4px 4px 0;
+        }
+        .instructions p {
+            margin: 0.25rem 0;
+        }
+        code {
+            background: #e9ecef;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            font-family: "Cascadia Code", "Fira Code", Consolas, monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="status-code">502</div>
+        <h1>Backend Service Unavailable</h1>
+        <p>The application server is not running or cannot be reached. IIS was unable to connect to the backend service.</p>
+        <div class="instructions">
+            <p><strong>To resolve this issue:</strong></p>
+            <p>Start the application server by running:</p>
+            <p><code>shiny run app.py</code></p>
+            <p>Then refresh this page.</p>
+        </div>
+        <p>If the problem persists, verify that the server is listening on <code>http://127.0.0.1:8000</code>.</p>
+    </div>
+</body>
+</html>
